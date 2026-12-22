@@ -30,6 +30,7 @@ Quick wins that don't require commitment purchases. Prioritize by estimated savi
 NAT Gateway: ~$0.045/hr (~$32/month) + ~$0.045/GB. Often the #1 surprise cost.
 
 **Always create free gateway endpoints for S3 and DynamoDB:**
+
 ```bash
 aws ec2 create-vpc-endpoint --vpc-id vpc-123abc \
   --service-name com.amazonaws.<REGION>.s3 --route-table-ids rtb-123abc

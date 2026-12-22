@@ -168,9 +168,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
       "skillPath": "skills/core-skills/aws-iam/SKILL.md",
-      "skillFolderHash": "5e1f56c0e6418455b9b11bfefd098b61f01cc287",
+      "skillFolderHash": "519babec2f0853885c6af876575c0f34c0921619",
       "installedAt": "2026-07-10T16:51:32.137Z",
-      "updatedAt": "2026-10-29T20:31:53.676Z"
+      "updatedAt": "2026-12-22T10:55:45.291Z"
     },
     "next-dev-loop": {
       "source": "vercel/next.js",
@@ -196,36 +196,36 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
       "skillPath": "skills/core-skills/aws-storage/SKILL.md",
-      "skillFolderHash": "a6fe28a3b0387e38f42f377ee941f92a145ea955",
+      "skillFolderHash": "d165c8227bef2c42632b3074e29216851eddaf6f",
       "installedAt": "2026-10-02T02:33:17.269Z",
-      "updatedAt": "2026-10-02T02:33:17.269Z"
+      "updatedAt": "2026-12-22T10:55:45.291Z"
     },
     "cloudfront": {
       "source": "aws/agent-toolkit-for-aws",
       "sourceType": "github",
       "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
       "skillPath": "skills/specialized-skills/networking-and-content-delivery-skills/cloudfront/SKILL.md",
-      "skillFolderHash": "eb2245594bad5e7edf65eed577c207f3f3e24355",
+      "skillFolderHash": "4e92eea24f387f8e48d4c68790a659d38033b37e",
       "installedAt": "2026-10-02T02:33:17.270Z",
-      "updatedAt": "2026-10-02T02:33:17.270Z"
+      "updatedAt": "2026-12-22T10:55:45.291Z"
     },
     "amazon-dynamodb": {
       "source": "aws/agent-toolkit-for-aws",
       "sourceType": "github",
       "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
       "skillPath": "skills/specialized-skills/database-skills/amazon-dynamodb/SKILL.md",
-      "skillFolderHash": "bb6942ff3dbee4dae93c36288145e414271a9423",
+      "skillFolderHash": "1f49d152da8c4f774e8a0c8b213260895a0f280b",
       "installedAt": "2026-10-02T02:33:17.271Z",
-      "updatedAt": "2026-10-02T02:33:17.271Z"
+      "updatedAt": "2026-12-22T10:55:45.291Z"
     },
     "aws-well-architected-review": {
       "source": "aws/agent-toolkit-for-aws",
       "sourceType": "github",
       "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
       "skillPath": "skills/core-skills/aws-well-architected-review/SKILL.md",
-      "skillFolderHash": "84c63e1a264f3be88da04a5884d9cbdd52be1194",
+      "skillFolderHash": "154cffe57323948c913220b599d75519eb4d8c07",
       "installedAt": "2026-10-02T02:33:17.271Z",
-      "updatedAt": "2026-10-02T02:33:17.271Z"
+      "updatedAt": "2026-12-22T10:55:45.291Z"
     },
     "amazon-eventbridge-event-bus": {
       "source": "aws/agent-toolkit-for-aws",
@@ -234,7 +234,79 @@
       "skillPath": "skills/specialized-skills/serverless-skills/amazon-eventbridge-event-bus/SKILL.md",
       "skillFolderHash": "f65bd04dd0780858ea98f1ca01f94ab815fceb0b",
       "installedAt": "2026-10-02T02:33:17.271Z",
-      "updatedAt": "2026-10-02T02:33:17.271Z"
+      "updatedAt": "2026-12-22T10:55:45.291Z"
+    },
+    "aws-billing-and-cost-management": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/core-skills/aws-billing-and-cost-management/SKILL.md",
+      "skillFolderHash": "478855623df347d2ec9b76bdd158bae752b08cde",
+      "installedAt": "2026-07-10T13:01:01-04:00",
+      "updatedAt": "2026-12-22T10:55:45.291Z"
+    },
+    "aws-containers": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/core-skills/aws-containers/SKILL.md",
+      "skillFolderHash": "6e201403b62281431c838f591a9656fd39a3ca7a",
+      "installedAt": "2026-07-10T13:01:01-04:00",
+      "updatedAt": "2026-12-22T10:55:45.291Z"
+    },
+    "aws-messaging-and-streaming": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/core-skills/aws-messaging-and-streaming/SKILL.md",
+      "skillFolderHash": "f5b1a4251023348ec2cafc7983347ade6dd94206",
+      "installedAt": "2026-07-10T13:01:01-04:00",
+      "updatedAt": "2026-12-22T10:55:45.291Z"
+    },
+    "aws-observability": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/core-skills/aws-observability/SKILL.md",
+      "skillFolderHash": "701a12a4a41361acce0d6f9eb59f86cf285f907f",
+      "installedAt": "2026-07-10T13:01:01-04:00",
+      "updatedAt": "2026-12-22T10:55:45.291Z"
+    },
+    "aws-sdk-js-v3-usage": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/core-skills/aws-sdk-js-v3-usage/SKILL.md",
+      "skillFolderHash": "be717dce9bb7d1da787cd4ebcb2b736831b490f5",
+      "installedAt": "2026-07-10T13:01:01-04:00",
+      "updatedAt": "2026-12-22T10:55:45.291Z"
+    },
+    "aws-sdk-python-usage": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/core-skills/aws-sdk-python-usage/SKILL.md",
+      "skillFolderHash": "b5a86516c050d6ff82d964d2e1105c34095e4ad6",
+      "installedAt": "2026-07-10T13:01:01-04:00",
+      "updatedAt": "2026-12-22T10:55:45.291Z"
+    },
+    "aws-serverless": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/core-skills/aws-serverless/SKILL.md",
+      "skillFolderHash": "0da7b6c24aee4b846fb0ff95a5aa9320c03c62f2",
+      "installedAt": "2026-07-10T13:01:01-04:00",
+      "updatedAt": "2026-12-22T10:55:45.291Z"
+    },
+    "signing-in-to-aws": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/core-skills/signing-in-to-aws/SKILL.md",
+      "skillFolderHash": "aaa724c249379a367c7556184cd3bd4b33e217ba",
+      "installedAt": "2026-07-10T13:01:01-04:00",
+      "updatedAt": "2026-12-22T10:55:45.291Z"
     }
   },
   "dismissed": {

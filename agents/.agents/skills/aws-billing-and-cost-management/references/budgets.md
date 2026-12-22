@@ -30,6 +30,7 @@ Each threshold is a separate entry in `NotificationsWithSubscribers`. Do NOT put
 ## Tag-Based Budget
 
 Use `CostFilters` with `TagKeyValue` key and `tag-key$tag-value` format:
+
 ```json
 "CostFilters": {"TagKeyValue": ["user:Environment$production"]}
 ```

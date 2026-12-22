@@ -11,6 +11,7 @@
 All Upfront (highest discount) > Partial Upfront > No Upfront (lowest discount).
 
 ## Break-Even Points
+
 - 1-year RI: typically 7-10 months
 - 3-year RI: typically 10-14 months
 

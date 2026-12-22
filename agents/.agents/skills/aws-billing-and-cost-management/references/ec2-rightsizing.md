@@ -53,6 +53,7 @@ Uses P99.5 percentile by default (excludes top 0.5% outliers). Default 20% CPU/m
 ## Savings Estimation Modes
 
 Check `effectiveRecommendationPreferences.savingsEstimationMode.source`:
+
 - `PublicPricing`: On-Demand pricing (default)
 - `CostExplorerRightsizing`: Incorporates SP/RI discounts
 - `CostOptimizationHub`: Custom pricing
@@ -78,6 +79,7 @@ aws compute-optimizer export-ec2-instance-recommendations \
 ## Analyzing a Recommendation
 
 When presenting a right-sizing recommendation to the user, include:
+
 1. Current instance type and specs (vCPUs, memory)
 2. Which metrics triggered the finding (with actual values)
 3. Recommended instance type and specs

@@ -18,20 +18,24 @@ aws compute-optimizer get-rds-db-instance-recommendations \
 ```
 
 ## Multi-AZ Considerations
+
 - Changes apply to both primary and standby instances
 - Failover timing may be affected by instance changes
 - Multi-AZ reduces downtime during modifications
 
 ## Read Replica Considerations
+
 - Recommendations synchronized with writer for promotion tiers ≤1
 - Smaller replica instances may increase replication lag
 
 ## Storage Considerations
+
 - Storage can only be increased, not decreased
 - Storage type changes may require specific instance types
 - gp3 provides more flexible IOPS/throughput provisioning than gp2
 
 ## Gotchas
+
 - DB instance modifications typically require brief downtime (5-10 min)
 - Engine version upgrades require compatibility assessment
 - Parameter group changes may be required after instance class change

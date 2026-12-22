@@ -13,6 +13,7 @@ AWS has three billing data formats. Determine which the customer is using before
 **How to tell which format a customer has:** Ask, or check the Data Exports console. If they reference `billing_period` as a string column, they're likely on Legacy CUR. If they reference `bill_billing_period_start_date` as a timestamp, they're on CUR 2.0.
 
 **Key query differences between Legacy CUR and CUR 2.0:**
+
 - **Billing period filter:** Legacy CUR uses `billing_period = '2026-03'` (string). CUR 2.0 uses `bill_billing_period_start_date = TIMESTAMP '2026-03-01'` (timestamp).
 - **Tags:** Legacy CUR CSV has `resource_tags_user_<tagname>` as separate columns. CUR 2.0 nests all tags into a `resource_tags` map column — query with `resource_tags['user:tagname']`.
 - **Product attributes:** Legacy CUR has `product_<attribute>` as separate columns. CUR 2.0 nests into `product` map — query with `product['attribute']`.

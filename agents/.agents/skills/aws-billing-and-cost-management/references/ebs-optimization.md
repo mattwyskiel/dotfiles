@@ -5,6 +5,7 @@
 ## Volume Type Comparison
 
 ### gp2 vs gp3
+
 - gp2: IOPS tied to volume size (3 IOPS/GB). Uses burst buffer — can burst to 3,000 IOPS temporarily, then drops to baseline when credits depleted. A 100 GB gp2 volume has only 300 IOPS baseline.
 - gp3: ~20% lower per-GB cost ($0.08 vs $0.10 in us-east-1; verify regional prices via Price List API). Consistent 3,000 IOPS + 125 MB/s baseline included for ANY volume size. No burst buffer. IOPS and throughput provisioned independently.
 
@@ -27,6 +28,7 @@ aws compute-optimizer get-ebs-volume-recommendations \
 ```
 
 ## Root Volume Considerations
+
 - Root volumes contain the OS — modifications require extra caution
 - Many modern instance types support Elastic Volumes for online modification
 - Some older types may require scheduled restart
@@ -43,6 +45,7 @@ Savings = (current_GB × gp2_$/GB) − (current_GB × gp3_$/GB + max(0, needed_I
 Look up regional prices via Price List API (see `references/pricing-lookup.md`). Prices vary significantly by region. `needed_IOPS` and `needed_throughput_MBps`: use Compute Optimizer recommended values when available, otherwise observed P99 from CloudWatch.
 
 ## Gotchas
+
 - gp2 burst buffer depletion causes sudden performance drops — common cause of unexplained latency
 - Volume modifications are online (no detach needed) but take time to complete
 - Storage can only be increased, not decreased

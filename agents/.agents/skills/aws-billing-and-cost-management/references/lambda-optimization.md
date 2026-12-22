@@ -5,6 +5,7 @@
 ## Memory-CPU Relationship
 
 Lambda allocates CPU proportional to memory:
+
 - 1,769 MB = 1 full vCPU
 - 10,240 MB = 6 vCPUs
 

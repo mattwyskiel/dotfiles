@@ -3,6 +3,7 @@
 > **Pricing note:** All prices shown are approximate as of early 2026 and may change. Always verify current pricing before reporting to users.
 
 ## Defaults
+
 - Metric: `UnblendedCost` (single account). Use `AmortizedCost` when customer has SPs/RIs.
 - Exclude Credits/Refunds: `--filter '{"Not":{"Dimensions":{"Key":"RECORD_TYPE","Values":["Credit","Refund"]}}}'`
 - End date is **exclusive**: `Start=2026-03-01,End=2026-04-01` returns all of March.
@@ -27,6 +28,7 @@
 ## Usage Quantity Analysis
 
 When using `USAGE_QUANTITY` metric:
+
 - MUST group by usage type OR filter for usage types with the same unit (e.g., GB-month)
 - NEVER aggregate different usage units (GB-months + instance-hours)
 - If API returns usage units of `"NA"`, multiple units were aggregated — discard these results
@@ -36,6 +38,7 @@ When using `USAGE_QUANTITY` metric:
 Data transfer costs in Cost Explorer are spread across multiple usage type patterns. Use a script with regex for accurate filtering — do NOT rely on broad keyword matching (`Bytes`, `Transfer`) as it produces many false positives.
 
 **Core data transfer** (product family "Data Transfer" in CUR):
+
 - `DataTransfer-*-Bytes` — Internet ingress/egress, intra-region cross-AZ
 - `*-AWS-Out-Bytes`, `*-AWS-In-Bytes` — inter-region transfer
 - `*-Bytes-Internet`, `*-Bytes-AWS` — Global Accelerator
@@ -44,6 +47,7 @@ Data transfer costs in Cost Explorer are spread across multiple usage type patte
 - `*-ABytes-*` — S3 Transfer Acceleration
 
 **Networking data processing** (billed under respective services, not under "Data Transfer"):
+
 - `*-NatGateway-Bytes` — per-byte NAT Gateway processing (service: `EC2 - Other`)
 - `*-VpcEndpoint-Bytes` — per-byte VPC Endpoint / PrivateLink processing (service: `Amazon Virtual Private Cloud`)
 - `*-TransitGateway-Bytes` — per-byte Transit Gateway processing (service: `Amazon Virtual Private Cloud`)
@@ -55,6 +59,7 @@ Data transfer costs in Cost Explorer are spread across multiple usage type patte
 Group by both `SERVICE` and `USAGE_TYPE` to disambiguate `DataProcessing-Bytes`. Only include it when the service is `Elastic Load Balancing`.
 
 **Networking infrastructure** (hourly charges for networking resources that facilitate data movement):
+
 - `*-NatGateway-Hours` — NAT Gateway hourly charge
 - `*-VpcEndpoint-Hours` — VPC Endpoint hourly charge
 - `*-TransitGateway-Hours` — Transit Gateway attachment hourly charge
@@ -67,6 +72,7 @@ Include both networking categories in your analysis as separate sections — cus
 `Ingestion-Bytes` (CloudWatch Logs), `PaidEventsAnalyzed-Bytes` (CloudTrail), `QueryScanned-Bytes` (Logs Insights), `VendedLog-Bytes`, `LambdaNetworkLogsAnalyzed-Bytes`, `Select-Scanned-Bytes`/`Select-Returned-Bytes` (S3 Select).
 
 **Script:** Query `GetCostAndUsage` grouped by both `SERVICE` and `USAGE_TYPE` (max 2 GroupBy per request), then filter:
+
 ```python
 import re
 TRANSFER_RE = re.compile(r'DataTransfer|AWS-(In|Out)-Bytes|Bytes-(Internet|AWS)|CloudFront-.*-Bytes|DataXfer|-ABytes-')
@@ -93,6 +99,7 @@ For deeper analysis with resource-level detail, recommend CUR + Athena with `pro
 ## Resource-Level Analysis
 
 Use `GetCostAndUsageWithResources` (not `GetCostAndUsage`) for individual resource costs.
+
 - Only available for past 14 days
 - Requires opt-in via Cost Management Preferences (per-service)
 - MUST include a filter (typically by service) and group by `RESOURCE_ID`

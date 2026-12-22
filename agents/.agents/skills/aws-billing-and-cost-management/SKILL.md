@@ -1,13 +1,15 @@
 ---
 name: aws-billing-and-cost-management
-description: >-
-  Analyze AWS costs, find savings, manage budgets, evaluate Savings Plans and Reserved
-  Instances, right-size EC2/Lambda/RDS/EBS with Compute Optimizer, look up service
-  pricing, query CUR with Athena, detect cost anomalies, scope costs to billing views,
-  and monitor Free Tier usage. Triggers on: AWS bill, cost analysis, reduce spend,
-  savings plan, reserved instance, right-size, budget alert, cost optimization, pricing,
-  free tier, cost anomaly, CUR, cost audit, billing view, billing view ARN.
-version: 1
+description: |
+  Analyze AWS costs, find savings, manage budgets, evaluate Savings Plans and
+  Reserved Instances, right-size EC2/Lambda/RDS/EBS with Compute Optimizer,
+  look up service pricing, query CUR with Athena, detect cost anomalies,
+  scope costs to billing views, and monitor Free Tier usage. Triggers on:
+  AWS bill, cost analysis, reduce spend, savings plan, reserved instance,
+  right-size, budget alert, cost optimization, pricing, free tier, cost
+  anomaly, CUR, cost audit, billing view, billing view ARN.
+metadata:
+  version: "2"
 ---
 
 # Billing and Cost Management
@@ -19,6 +21,7 @@ Analyze, optimize, and manage AWS costs. This skill encodes domain expertise fro
 ## Usage
 
 Use this skill when:
+
 - Analyzing AWS spending, cost trends, or cost breakdowns
 - Setting up or managing budget alerts
 - Evaluating Savings Plans or Reserved Instance purchases
@@ -61,6 +64,7 @@ Read `references/deterministic-calculations.md` for patterns and examples.
 |----------|------|-----------|
 | What am I spending? Where are costs going up? | Cost Explorer | `references/cost-explorer.md` |
 | How much does a service cost? | Price List API | `references/pricing-lookup.md` |
+| How much will a planned workload or architecture cost per month? | Pricing Calculator | Load the `estimating-aws-workload-costs` skill |
 | Where can I save money? (start here) | Cost Optimization Hub | `references/cost-optimization-hub.md` |
 | Should I buy Savings Plans? | CE SP Recommendations | `references/savings-plans.md` |
 | Should I buy Reserved Instances? | CE RI Recommendations | `references/reserved-instances.md` |
@@ -76,6 +80,7 @@ Read `references/deterministic-calculations.md` for patterns and examples.
 ## Common Tasks
 
 ### Analyze costs by service
+
 ```bash
 aws ce get-cost-and-usage \
   --time-period Start=2026-03-01,End=2026-04-01 \
@@ -83,6 +88,7 @@ aws ce get-cost-and-usage \
   --metrics UnblendedCost \
   --group-by Type=DIMENSION,Key=SERVICE
 ```
+
 Default to `UnblendedCost`. Exclude Credits/Refunds with `--filter '{"Not":{"Dimensions":{"Key":"RECORD_TYPE","Values":["Credit","Refund"]}}}'`. End date is exclusive.
 
 ### Run a cost audit
@@ -99,13 +105,16 @@ Read `references/pricing-lookup.md` for service codes and attribute filters. Com
 A billing view scopes cost and usage data to a specific slice of an account's billing (e.g., a billing group, custom view, or the default primary view). When the user wants to analyze costs through a particular billing view, add `--billing-view-arn` to supported API calls.
 
 ### Discover available billing views
+
 ```bash
 aws billing list-billing-views \
   --billing-view-types PRIMARY CUSTOM BILLING_GROUP
 ```
+
 Requires `billing:ListBillingViews` permission.
 
 ### Use a billing view with Cost Explorer
+
 ```bash
 aws ce get-cost-and-usage \
   --time-period Start=2026-03-01,End=2026-04-01 \
@@ -117,6 +126,7 @@ aws ce get-cost-and-usage \
 
 ### Create a budget scoped to a billing view
 In the `--budget` JSON, include the `BillingViewArn` field:
+
 ```bash
 aws budgets create-budget --account-id ACCOUNT_ID \
   --budget '{

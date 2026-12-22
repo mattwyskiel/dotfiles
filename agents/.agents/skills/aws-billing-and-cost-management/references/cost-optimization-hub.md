@@ -58,6 +58,7 @@ client.get_recommendation(recommendationId='<id>')
 ```
 
 **Common mistakes agents make with COH:**
+
 - Using `RecommendationType` as groupBy (not a valid value — use `ResourceType` or `ActionType`)
 - Using `CostReduction` as orderBy dimension (not valid — use `EstimatedMonthlySavings`)
 - Using `DESC`/`ASC` instead of `Desc`/`Asc` (case-sensitive)
