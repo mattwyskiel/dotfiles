@@ -307,6 +307,105 @@
       "skillFolderHash": "aaa724c249379a367c7556184cd3bd4b33e217ba",
       "installedAt": "2026-07-10T13:01:01-04:00",
       "updatedAt": "2026-12-22T10:55:45.291Z"
+    },
+    "aws-auth": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/core-skills/aws-auth/SKILL.md",
+      "skillFolderHash": "09b054c0e3f930fc986d69c309909ffa3db7edf2",
+      "installedAt": "2026-12-22T11:12:33.796Z",
+      "updatedAt": "2026-12-22T11:12:33.796Z"
+    },
+    "aws-compute": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/core-skills/aws-compute/SKILL.md",
+      "skillFolderHash": "07c3b93ea27627db199c49b9f1ed3050db3ddf24",
+      "installedAt": "2026-12-22T11:12:33.796Z",
+      "updatedAt": "2026-12-22T11:12:33.796Z"
+    },
+    "aws-deployment": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/core-skills/aws-deployment/SKILL.md",
+      "skillFolderHash": "643f7dc0a70a5fa2168ef19acd7b5e07a37d19bb",
+      "installedAt": "2026-12-22T11:12:33.796Z",
+      "updatedAt": "2026-12-22T11:12:33.796Z"
+    },
+    "aws-emulator": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/core-skills/aws-emulator/SKILL.md",
+      "skillFolderHash": "6dccc065942d24428d6d63d448804ba845c170a6",
+      "installedAt": "2026-12-22T11:12:33.796Z",
+      "updatedAt": "2026-12-22T11:12:33.796Z"
+    },
+    "aws-investigation": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/core-skills/aws-investigation/SKILL.md",
+      "skillFolderHash": "21e9d6bc82e5dac27068f8ded286df50b97e17de",
+      "installedAt": "2026-12-22T11:12:33.796Z",
+      "updatedAt": "2026-12-22T11:12:33.796Z"
+    },
+    "aws-networking": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/core-skills/aws-networking/SKILL.md",
+      "skillFolderHash": "8f23b9485c9454b10f5abc47a00356b7db340d51",
+      "installedAt": "2026-12-22T11:12:33.796Z",
+      "updatedAt": "2026-12-22T11:12:33.796Z"
+    },
+    "aws-security": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/core-skills/aws-security/SKILL.md",
+      "skillFolderHash": "73fbfabb801bccf792e2e962b19e6af334a5d0ce",
+      "installedAt": "2026-12-22T11:12:33.796Z",
+      "updatedAt": "2026-12-22T11:12:33.796Z"
+    },
+    "estimating-aws-workload-costs": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/specialized-skills/aws-billing-and-cost-management-skills/estimating-aws-workload-costs/SKILL.md",
+      "skillFolderHash": "91689929cd2590df207f9835cf511eaa7cf19dc0",
+      "installedAt": "2026-12-22T11:12:33.796Z",
+      "updatedAt": "2026-12-22T11:12:33.796Z"
+    },
+    "aws-media-services": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/specialized-skills/media-services-skills/aws-media-services/SKILL.md",
+      "skillFolderHash": "d549d1375704aa5f9d12184447eaae1c1d57332b",
+      "installedAt": "2026-12-22T11:12:33.796Z",
+      "updatedAt": "2026-12-22T11:12:33.796Z"
+    },
+    "aws-systems-manager": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/specialized-skills/operations-skills/aws-systems-manager/SKILL.md",
+      "skillFolderHash": "31c1809516d9ace9809f420915920beafeaa3b18",
+      "installedAt": "2026-12-22T11:12:33.796Z",
+      "updatedAt": "2026-12-22T11:12:33.796Z"
+    },
+    "aws-lambda-web-functions": {
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws.git",
+      "skillPath": "skills/specialized-skills/serverless-skills/aws-lambda-web-functions/SKILL.md",
+      "skillFolderHash": "2f8da31954893876e9859ec3822edfbd39319517",
+      "installedAt": "2026-12-22T11:12:33.796Z",
+      "updatedAt": "2026-12-22T11:12:33.796Z"
     }
   },
   "dismissed": {
