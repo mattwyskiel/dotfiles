@@ -8,4 +8,6 @@ spell/
 # Proprietary pfw skills (symlinks to external paths)
 agents/.agents/skills/pfw-*/
 
+opencode/.config/opencode/service.json
+
 node_modules
