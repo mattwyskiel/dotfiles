@@ -69,3 +69,7 @@ if command -v mise >/dev/null 2>&1; then
   eval "$(mise activate zsh)"
 fi
 export PATH="/opt/homebrew/opt/bison/bin:$PATH"
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/matthewwyskiel/.local/bin:$PATH"
